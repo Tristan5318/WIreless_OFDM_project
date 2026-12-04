@@ -1,0 +1,2 @@
+Profile,PayloadBits,Eta,Frame_s,Trials,Received,FrameFailure_percent,ClippedTrials,BER_percent,WorstBER_percent,EVM_percent,EtaWithPadding,CorrectBitEta,CorrectBitEtaWithPadding,MeanSyncScore,PassedTrials,AllPass
+A0_Original,51200,1.27211290001988,20.124,1,1,0,0,0,0,6.1998169561243,1.15711444585066,1.27211290001988,1.15711444585066,0.968476290913829,1,1

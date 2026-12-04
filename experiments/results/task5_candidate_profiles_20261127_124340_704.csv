@@ -1,0 +1,4 @@
+Role,Profile,N,CP,Nd,Nt,BitsPerCarrier,PreambleSymbols,Estimator,Tracker,GainTracking,Eta,Improvement_percent,ScreenQualified,ValidationQualified,ValidationPassedRows,ValidationRequiredRows,Status
+A - Baseline,Baseline,512,256,48,1,2,500,ls,none,0,1.26968381897086,0,NaN,NaN,0,0,Reference
+B - Robust,R_N512_C32_T2_P250_G1,512,32,48,2,2,250,ls,predictive,1,1.76933045356371,39.3520518358531,0,0,11,12,Exploratory candidate
+C - High efficiency,H_Q64_N512_C24_T1_P125_DLS,512,24,16,1,6,125,delay_ls,none,0,5.20567676339759,309.997881804702,1,1,2,2,Qualified in simulation

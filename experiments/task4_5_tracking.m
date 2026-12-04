@@ -1,0 +1,12 @@
+% TASK 4 - tracking
+clear;
+close all;
+clc;
+
+root=fileparts(fileparts(mfilename('fullpath')));
+
+addpath(genpath(root));
+
+n_trials=1;
+
+[results,details]=task4.run_stage('tracking',n_trials);
